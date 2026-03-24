@@ -285,14 +285,6 @@ private fun StatusBar(uiState: VoiceTranscriberUiState) {
                     style = MaterialTheme.typography.bodySmall,
                 )
             }
-            if (uiState.debugInfo != null) {
-                Spacer(modifier = Modifier.height(6.dp))
-                Text(
-                    text = uiState.debugInfo,
-                    color = Color(0xFFA8C8B8),
-                    style = MaterialTheme.typography.bodySmall,
-                )
-            }
         }
     }
 }
